@@ -1148,7 +1148,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"proxy\": \"http://xijjghco:u5vrza110gdw@xx.xx.xx.xx:6754\", // (optional) support array [\"http://proxy1:8080\", \"socks5://proxy2:1080\"]\n    \"status\": \"active\", // active | inactive\n    \"notes\": \"Some notes\" // (optional)\n}",
+          "raw": "{\n    \"proxy\": \"http://xxx:xxx@xx.xx.xx.xx:6754\", // (optional) support array [\"http://proxy1:8080\", \"socks5://proxy2:1080\"]\n    \"status\": \"active\", // active | inactive\n    \"notes\": \"Some notes\" // (optional)\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -1302,7 +1302,7 @@
             }
           ],
           "cookie": [],
-          "body": "{\n    \"success\": true,\n    \"account\": {\n        \"id\": \"5fb787cf-79ef-4582-a159-3e65829f757b\",\n        \"username\": \"yaniamelia\",\n        \"proxy\": \"http://xijjghco:u5vrza110gdw@31.59.20.176:6754\",\n        \"notes\": \"Some notes\",\n        \"sessionDir\": null,\n        \"createdAt\": \"2026-04-03T03:32:16.251Z\",\n        \"updatedAt\": \"2026-04-03T05:27:14.179Z\",\n        \"lastUsedAt\": \"2026-04-03T04:46:37.025Z\",\n        \"status\": \"active\"\n    }\n}"
+          "body": "{\n    \"success\": true,\n    \"account\": {\n        \"id\": \"5fb787cf-79ef-4582-a159-3e65829f757b\",\n        \"username\": \"yaniamelia\",\n        \"proxy\": \"http://xxx:xxx@xx.xx.xxx.xxx:xx\",\n        \"notes\": \"Some notes\",\n        \"sessionDir\": null,\n        \"createdAt\": \"2026-04-03T03:32:16.251Z\",\n        \"updatedAt\": \"2026-04-03T05:27:14.179Z\",\n        \"lastUsedAt\": \"2026-04-03T04:46:37.025Z\",\n        \"status\": \"active\"\n    }\n}"
         }
       ]
     },
