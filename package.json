@@ -1,0 +1,39 @@
+{
+  "name": "tiktok-auto-post",
+  "version": "1.0.0",
+  "description": "TikTok video auto-upload system",
+  "author": "https://github.com/ZumaAkbarID",
+  "main": "api/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start:api": "node api/server.js",
+    "start:worker": "node worker/index.js",
+    "start:all": "pm2 start ecosystem.config.js",
+    "dev:api": "nodemon --ignore 'data/' --ignore 'uploads/' --ignore 'logs/' --ignore '*.png' --ignore '*.mp4' api/server.js",
+    "dev:worker": "nodemon --ignore 'data/' --ignore 'uploads/' --ignore 'logs/' --ignore '*.png' --ignore '*.mp4' worker/index.js",
+    "export-cookies": "node scripts/exportCookies.js",
+    "install:browsers": "npx playwright install chromium",
+    "test:upload": "node upload_test.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "bullmq": "^5.12.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet": "^7.1.0",
+    "ioredis": "^5.3.2",
+    "multer": "^2.1.1",
+    "playwright": "^1.44.1",
+    "proper-lockfile": "^4.1.2",
+    "uuid": "^9.0.1",
+    "winston": "^3.13.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.3"
+  }
+}

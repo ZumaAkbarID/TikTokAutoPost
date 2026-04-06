@@ -1,0 +1,32 @@
+{
+  "ignore": [
+    "data",
+    "data/",
+    "data/*",
+    "data/**/*",
+    "uploads",
+    "uploads/",
+    "uploads/*",
+    "uploads/**/*",
+    "logs",
+    "logs/",
+    "logs/*",
+    "logs/**/*",
+    "*.png",
+    "*.jpg",
+    "*.mp4",
+    "*.webm",
+    "example/",
+    ".git/"
+  ],
+  "watch": [
+    "api",
+    "worker",
+    "automation",
+    "utils",
+    "config",
+    "queue"
+  ],
+  "ext": "js,json",
+  "delay": 1000
+}
