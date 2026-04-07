@@ -70,9 +70,16 @@ async function launchBrowser(account) {
     contextOptions.proxy = proxy;
   }
 
+  // Use system Chromium on Docker/VPS if env var is set, otherwise use Playwright's bundled binary
+  const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined;
+  if (executablePath) {
+    logger.info('Using system Chromium executable', { executablePath });
+  }
+
   // Use persistent context (survives browser restarts, keeps session cookies on disk)
   const context = await chromium.launchPersistentContext(userDataDir, {
     headless: config.browser.headless,
+    executablePath,
     args: launchArgs,
     timeout: config.browser.timeout,
     ...contextOptions,

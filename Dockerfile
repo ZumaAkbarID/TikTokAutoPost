@@ -40,9 +40,13 @@ RUN apt-get update && apt-get install -y \
     --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
-# Tell Playwright to use system Chromium
+# Tell Playwright to use system Chromium (not its own downloaded binary)
 ENV PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
+ENV PLAYWRIGHT_BROWSERS_PATH=0
 ENV PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/usr/bin/chromium
+
+# Verify chromium is available at the expected path
+RUN which chromium || which chromium-browser && echo "Chromium found OK"
 
 WORKDIR /app
 
