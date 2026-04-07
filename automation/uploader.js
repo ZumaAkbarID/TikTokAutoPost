@@ -416,8 +416,8 @@ async function detectRestrictionModal(page) {
 }
 
 async function waitForUploadComplete(frame, page, accountId) {
-  const maxMs = 120_000;
-  const pollMs = 2_500;
+  const maxMs = 300_000; // 5 minutes
+  const pollMs = 5_000;
   let elapsed = 0;
 
   while (elapsed < maxMs) {
@@ -447,7 +447,7 @@ async function waitForUploadComplete(frame, page, accountId) {
 
 async function waitForPostSuccess(page, accountId) {
   const POLL_MS = 1500;
-  const MAX_WAIT = 60_000;
+  const MAX_WAIT = 120_000;
   let elapsed = 0;
 
   while (elapsed < MAX_WAIT) {
